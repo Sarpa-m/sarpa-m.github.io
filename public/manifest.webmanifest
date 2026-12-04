@@ -1,15 +1,16 @@
 {
   "name": "sarpa.dev",
   "short_name": "sarpa.dev",
-  "description": "Portfólio de Maurício Sarpa — Analista de Tecnologia.",
+  "description": "Portfólio de Maurício Sarpa — Segurança da Informação, GRC e Automação.",
   "start_url": "/",
   "scope": "/",
   "display": "minimal-ui",
-  "background_color": "#060912",
-  "theme_color": "#060912",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
   "lang": "pt-BR",
   "icons": [
-    { "src": "/icons/ponto-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icons/ponto-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icons/sarpa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/sarpa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
