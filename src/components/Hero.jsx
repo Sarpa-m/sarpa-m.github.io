@@ -1,35 +1,32 @@
 export default function Hero() {
   return (
-    <header className="hero" id="hero">
-      <div className="container">
-        <p className="hero__eyebrow">Portfólio</p>
+    <header className="pf-hero" id="hero">
+      <div className="pf-container">
+        <div className="pf-hero__content">
+          <p className="pf-hero__role">Segurança da Informação · GRC &amp; Automação</p>
 
-        <h1 className="hero__name">
-          Maurício<br />Sarpa
-        </h1>
+          <h1 className="pf-hero__name">Maurício Sarpa</h1>
 
-        <p className="hero__role">
-          <span className="prefix">{'>'}</span>
-          Segurança da Informação · GRC &amp; Automação
-          <span className="cursor" aria-hidden="true" />
-        </p>
+          <p className="pf-hero__summary">
+            Atuação em Governança, Risco e Conformidade na AuditSafe, com base sólida
+            em infraestrutura de redes, sistemas Linux/Windows e desenvolvimento de
+            automações aplicadas a dados e operações.
+          </p>
 
-        <p className="hero__status">
-          <span className="hero__status-dot" />
-          Aberto a novas oportunidades
-        </p>
+          <div className="pf-hero__meta">
+            <span>Mogi Mirim / São Paulo, SP</span>
+            <span>Engenharia da Computação — FHO</span>
+          </div>
 
-        <div className="hero__cta">
-          <a href="#experiencia" className="btn-primary">Ver experiência</a>
-          <a href="#contato" className="btn-outline">Contato</a>
+          <div className="pf-hero__actions">
+            <a href="#experiencia" className="pf-btn pf-btn--primary">
+              Ver trajetória
+            </a>
+            <a href="#contato" className="pf-btn pf-btn--secondary">
+              Entrar em contato
+            </a>
+          </div>
         </div>
-      </div>
-
-      <div className="hero__scroll" aria-hidden="true">
-        <span>scroll</span>
-        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
-          <path d="M7 1v12M1 7l6 6 6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-        </svg>
       </div>
     </header>
   );
